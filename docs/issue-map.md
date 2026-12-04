@@ -3,7 +3,7 @@
 This file is a navigation and provenance index derived from GitHub Issues. **GitHub Issues are the source of truth** for methodology, knowledge, product specifications, and work. This index does not duplicate their content.
 
 - Normative methodology: [issue #1](https://github.com/guesant/sysnaut/issues/1), whose title, body, and identity were preserved.
-- Shared Project: [SysNaut](https://github.com/users/guesant/projects/3) (private).
+- Shared Project: [SysNaut](https://github.com/users/guesant/projects/3) (visibility currently reported as public by `gh project view`; this migration did not change it).
 - Migration source snapshot: local `spec/` contents present on 2026-12-04; stable IDs are preserved, and new IDs are identified below.
 - Bootstrap exception: to avoid account-wide Issue Fields, this repository uses labels for category and project-local fields for project planning. The globally shared issue types were created after explicit approval. No Project iteration/cycle was created.
 - The complete original input snapshot, including non-Markdown files, is preserved at [`docs/archive/spec-original-2026-12-04.tar.gz`](archive/spec-original-2026-12-04.tar.gz); verify it with the adjacent SHA-256 file. It is an immutable migration archive, not a competing specification.
