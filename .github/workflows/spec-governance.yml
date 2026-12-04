@@ -1,0 +1,17 @@
+name: Specification governance
+on:
+  pull_request:
+    paths:
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/scripts/validate_issue_forms.py"
+      - ".github/workflows/spec-governance.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  issue-forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Validate issue type and category templates
+        run: python3 .github/scripts/validate_issue_forms.py

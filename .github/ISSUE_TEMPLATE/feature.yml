@@ -1,0 +1,85 @@
+name: "Feature"
+description: "Create a Feature record using the SysNaut specification methodology."
+title: "Feature: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Feature"
+body:
+  - type: markdown
+    attributes:
+      value: "## Purpose and user value"
+  - type: textarea
+    id: purpose-and-user-value
+    attributes:
+      label: "Purpose and user value"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe purpose and user value."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Expected behavior"
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "Expected behavior"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe expected behavior."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope and exclusions"
+  - type: textarea
+    id: scope-and-exclusions
+    attributes:
+      label: "Scope and exclusions"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope and exclusions."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Acceptance outcomes"
+  - type: textarea
+    id: acceptance-outcomes
+    attributes:
+      label: "Acceptance outcomes"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe acceptance outcomes."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Related use cases and capabilities"
+  - type: textarea
+    id: related-use-cases-and-capabilities
+    attributes:
+      label: "Related use cases and capabilities"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe related use cases and capabilities."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Requirements and coverage"
+  - type: textarea
+    id: requirements-and-coverage
+    attributes:
+      label: "Requirements and coverage"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe requirements and coverage."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Open questions"
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: "Open questions"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe open questions."
+    validations:
+      required: false

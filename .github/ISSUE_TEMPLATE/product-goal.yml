@@ -1,0 +1,74 @@
+name: "Product Goal"
+description: "Create a Product Goal record using the SysNaut specification methodology."
+title: "Product Goal: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Product Goal"
+body:
+  - type: markdown
+    attributes:
+      value: "## Desired outcome"
+  - type: textarea
+    id: desired-outcome
+    attributes:
+      label: "Desired outcome"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe desired outcome."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Motivation and actors"
+  - type: textarea
+    id: motivation-and-actors
+    attributes:
+      label: "Motivation and actors"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe motivation and actors."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Success measures"
+  - type: textarea
+    id: success-measures
+    attributes:
+      label: "Success measures"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe success measures."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Opportunities and candidate solutions"
+  - type: textarea
+    id: opportunities-and-candidate-solutions
+    attributes:
+      label: "Opportunities and candidate solutions"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe opportunities and candidate solutions."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope and constraints"
+  - type: textarea
+    id: scope-and-constraints
+    attributes:
+      label: "Scope and constraints"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope and constraints."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Relationships"
+  - type: textarea
+    id: relationships
+    attributes:
+      label: "Relationships"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe relationships."
+    validations:
+      required: false

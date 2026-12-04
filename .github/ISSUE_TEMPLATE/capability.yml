@@ -1,0 +1,74 @@
+name: "Capability"
+description: "Create a Capability record using the SysNaut specification methodology."
+title: "Capability: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Capability"
+body:
+  - type: markdown
+    attributes:
+      value: "## Purpose"
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "Purpose"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe purpose."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope"
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Scope"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Actors and supported goals"
+  - type: textarea
+    id: actors-and-supported-goals
+    attributes:
+      label: "Actors and supported goals"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe actors and supported goals."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Use cases and features"
+  - type: textarea
+    id: use-cases-and-features
+    attributes:
+      label: "Use cases and features"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe use cases and features."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Applicable constraints"
+  - type: textarea
+    id: applicable-constraints
+    attributes:
+      label: "Applicable constraints"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe applicable constraints."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Implementation coverage"
+  - type: textarea
+    id: implementation-coverage
+    attributes:
+      label: "Implementation coverage"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe implementation coverage."
+    validations:
+      required: false

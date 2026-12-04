@@ -1,0 +1,74 @@
+name: "Methodology"
+description: "Create a Methodology record using the SysNaut specification methodology."
+title: "Methodology: "
+labels:
+  - "category:knowledge"
+  - "needs-triage"
+type: "Methodology"
+body:
+  - type: markdown
+    attributes:
+      value: "## Purpose"
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "Purpose"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe purpose."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Principles"
+  - type: textarea
+    id: principles
+    attributes:
+      label: "Principles"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe principles."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope and applicability"
+  - type: textarea
+    id: scope-and-applicability
+    attributes:
+      label: "Scope and applicability"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope and applicability."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Normative rules"
+  - type: textarea
+    id: normative-rules
+    attributes:
+      label: "Normative rules"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe normative rules."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Governance and review"
+  - type: textarea
+    id: governance-and-review
+    attributes:
+      label: "Governance and review"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe governance and review."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## References"
+  - type: textarea
+    id: references
+    attributes:
+      label: "References"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe references."
+    validations:
+      required: false

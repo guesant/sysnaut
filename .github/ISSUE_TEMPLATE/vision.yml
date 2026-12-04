@@ -1,0 +1,74 @@
+name: "Vision"
+description: "Create a Vision record using the SysNaut specification methodology."
+title: "Vision: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Vision"
+body:
+  - type: markdown
+    attributes:
+      value: "## Purpose"
+  - type: textarea
+    id: purpose
+    attributes:
+      label: "Purpose"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe purpose."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Intended users"
+  - type: textarea
+    id: intended-users
+    attributes:
+      label: "Intended users"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe intended users."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Problems and value proposition"
+  - type: textarea
+    id: problems-and-value-proposition
+    attributes:
+      label: "Problems and value proposition"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe problems and value proposition."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Product boundaries"
+  - type: textarea
+    id: product-boundaries
+    attributes:
+      label: "Product boundaries"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe product boundaries."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Principles and success direction"
+  - type: textarea
+    id: principles-and-success-direction
+    attributes:
+      label: "Principles and success direction"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe principles and success direction."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Related goals"
+  - type: textarea
+    id: related-goals
+    attributes:
+      label: "Related goals"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe related goals."
+    validations:
+      required: false

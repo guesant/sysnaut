@@ -1,0 +1,74 @@
+name: "Roadmap"
+description: "Create a Roadmap record using the SysNaut specification methodology."
+title: "Roadmap: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Roadmap"
+body:
+  - type: markdown
+    attributes:
+      value: "## Direction"
+  - type: textarea
+    id: direction
+    attributes:
+      label: "Direction"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe direction."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Now"
+  - type: textarea
+    id: now
+    attributes:
+      label: "Now"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe now."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Next"
+  - type: textarea
+    id: next
+    attributes:
+      label: "Next"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe next."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Later"
+  - type: textarea
+    id: later
+    attributes:
+      label: "Later"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe later."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Dependencies and risks"
+  - type: textarea
+    id: dependencies-and-risks
+    attributes:
+      label: "Dependencies and risks"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe dependencies and risks."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Review policy"
+  - type: textarea
+    id: review-policy
+    attributes:
+      label: "Review policy"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe review policy."
+    validations:
+      required: false

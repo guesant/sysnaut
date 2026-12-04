@@ -1,0 +1,52 @@
+name: "Actor"
+description: "Create a Actor record using the SysNaut specification methodology."
+title: "Actor: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Actor"
+body:
+  - type: markdown
+    attributes:
+      value: "## Role"
+  - type: textarea
+    id: role
+    attributes:
+      label: "Role"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe role."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Goals and context"
+  - type: textarea
+    id: goals-and-context
+    attributes:
+      label: "Goals and context"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe goals and context."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Relevant constraints"
+  - type: textarea
+    id: relevant-constraints
+    attributes:
+      label: "Relevant constraints"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe relevant constraints."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Related use cases"
+  - type: textarea
+    id: related-use-cases
+    attributes:
+      label: "Related use cases"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe related use cases."
+    validations:
+      required: false

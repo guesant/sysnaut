@@ -1,0 +1,74 @@
+name: "ADR"
+description: "Create a ADR record using the SysNaut specification methodology."
+title: "ADR: "
+labels:
+  - "category:knowledge"
+  - "needs-triage"
+type: "ADR"
+body:
+  - type: markdown
+    attributes:
+      value: "## Context"
+  - type: textarea
+    id: context
+    attributes:
+      label: "Context"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe context."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Considered options"
+  - type: textarea
+    id: considered-options
+    attributes:
+      label: "Considered options"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe considered options."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Decision"
+  - type: textarea
+    id: decision
+    attributes:
+      label: "Decision"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe decision."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Consequences"
+  - type: textarea
+    id: consequences
+    attributes:
+      label: "Consequences"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe consequences."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Validation and reconsideration"
+  - type: textarea
+    id: validation-and-reconsideration
+    attributes:
+      label: "Validation and reconsideration"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe validation and reconsideration."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Relationships"
+  - type: textarea
+    id: relationships
+    attributes:
+      label: "Relationships"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe relationships."
+    validations:
+      required: false

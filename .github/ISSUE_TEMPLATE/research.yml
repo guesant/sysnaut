@@ -1,0 +1,74 @@
+name: "Research"
+description: "Create a Research record using the SysNaut specification methodology."
+title: "Research: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Research"
+body:
+  - type: markdown
+    attributes:
+      value: "## Question and decision needed"
+  - type: textarea
+    id: question-and-decision-needed
+    attributes:
+      label: "Question and decision needed"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe question and decision needed."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope and exclusions"
+  - type: textarea
+    id: scope-and-exclusions
+    attributes:
+      label: "Scope and exclusions"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope and exclusions."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Method and evidence"
+  - type: textarea
+    id: method-and-evidence
+    attributes:
+      label: "Method and evidence"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe method and evidence."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Findings"
+  - type: textarea
+    id: findings
+    attributes:
+      label: "Findings"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe findings."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Recommendation and consequences"
+  - type: textarea
+    id: recommendation-and-consequences
+    attributes:
+      label: "Recommendation and consequences"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe recommendation and consequences."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Follow-up"
+  - type: textarea
+    id: follow-up
+    attributes:
+      label: "Follow-up"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe follow-up."
+    validations:
+      required: false

@@ -1,0 +1,74 @@
+name: "Use-Case Slice"
+description: "Create a Use-Case Slice record using the SysNaut specification methodology."
+title: "Use-Case Slice: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Use-Case Slice"
+body:
+  - type: markdown
+    attributes:
+      value: "## User outcome"
+  - type: textarea
+    id: user-outcome
+    attributes:
+      label: "User outcome"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe user outcome."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Use case and feature"
+  - type: textarea
+    id: use-case-and-feature
+    attributes:
+      label: "Use case and feature"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe use case and feature."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Acceptance criteria"
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe acceptance criteria."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Client and platform"
+  - type: textarea
+    id: client-and-platform
+    attributes:
+      label: "Client and platform"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe client and platform."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Dependencies"
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: "Dependencies"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe dependencies."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Verification evidence"
+  - type: textarea
+    id: verification-evidence
+    attributes:
+      label: "Verification evidence"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe verification evidence."
+    validations:
+      required: false

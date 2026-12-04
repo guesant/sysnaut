@@ -1,0 +1,63 @@
+name: "Bug"
+description: "Create a Bug record using the SysNaut specification methodology."
+title: "Bug: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Bug"
+body:
+  - type: markdown
+    attributes:
+      value: "## Observed behavior"
+  - type: textarea
+    id: observed-behavior
+    attributes:
+      label: "Observed behavior"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe observed behavior."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Expected behavior"
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: "Expected behavior"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe expected behavior."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Steps to reproduce"
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: "Steps to reproduce"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe steps to reproduce."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Environment and version"
+  - type: textarea
+    id: environment-and-version
+    attributes:
+      label: "Environment and version"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe environment and version."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Impact and evidence"
+  - type: textarea
+    id: impact-and-evidence
+    attributes:
+      label: "Impact and evidence"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe impact and evidence."
+    validations:
+      required: false

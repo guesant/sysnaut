@@ -1,0 +1,63 @@
+name: "Task"
+description: "Create a Task record using the SysNaut specification methodology."
+title: "Task: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Task"
+body:
+  - type: markdown
+    attributes:
+      value: "## Objective and expected outcome"
+  - type: textarea
+    id: objective-and-expected-outcome
+    attributes:
+      label: "Objective and expected outcome"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe objective and expected outcome."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope"
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Scope"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Completion criteria"
+  - type: textarea
+    id: completion-criteria
+    attributes:
+      label: "Completion criteria"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe completion criteria."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Dependencies"
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: "Dependencies"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe dependencies."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Verification evidence"
+  - type: textarea
+    id: verification-evidence
+    attributes:
+      label: "Verification evidence"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe verification evidence."
+    validations:
+      required: false
