@@ -4,13 +4,13 @@ on:
     branches: [main]
     paths:
       - ".github/ISSUE_TEMPLATE/**"
-      - ".github/scripts/validate_issue_forms.py"
+      - ".github/scripts/**"
       - ".github/workflows/**"
       - ".github/zizmor.yml"
   pull_request:
     paths:
       - ".github/ISSUE_TEMPLATE/**"
-      - ".github/scripts/validate_issue_forms.py"
+      - ".github/scripts/**"
       - ".github/workflows/**"
       - ".github/zizmor.yml"
   workflow_dispatch:
@@ -28,6 +28,8 @@ jobs:
           persist-credentials: false
       - name: Validate issue type and category templates
         run: python3 .github/scripts/validate_issue_forms.py
+      - name: Test issue invariant validator
+        run: python3 -m unittest discover -s .github/scripts -p 'test_*.py'
   actionlint:
     runs-on: ubuntu-latest
     permissions:
@@ -50,4 +52,4 @@ jobs:
         with:
           enable-cache: false
       - name: Audit GitHub Actions workflows
-        run: uvx "zizmor@${ZIZMOR_VERSION}" --offline --format=github .github/workflows/
+        run: uvx "zizmor@${ZIZMOR_VERSION}" --format=github .github/workflows/
