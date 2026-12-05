@@ -1,0 +1,74 @@
+name: "Specification Change"
+description: "Create a Specification Change record using the SysNaut specification methodology."
+title: "Specification Change: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Specification Change"
+body:
+  - type: markdown
+    attributes:
+      value: "## Current specification"
+  - type: textarea
+    id: current-specification
+    attributes:
+      label: "Current specification"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe current specification."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Proposed change"
+  - type: textarea
+    id: proposed-change
+    attributes:
+      label: "Proposed change"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe proposed change."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Rationale and evidence"
+  - type: textarea
+    id: rationale-and-evidence
+    attributes:
+      label: "Rationale and evidence"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe rationale and evidence."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Affected artifacts"
+  - type: textarea
+    id: affected-artifacts
+    attributes:
+      label: "Affected artifacts"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe affected artifacts."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Compatibility and release impact"
+  - type: textarea
+    id: compatibility-and-release-impact
+    attributes:
+      label: "Compatibility and release impact"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe compatibility and release impact."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Acceptance and approval"
+  - type: textarea
+    id: acceptance-and-approval
+    attributes:
+      label: "Acceptance and approval"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe acceptance and approval."
+    validations:
+      required: false

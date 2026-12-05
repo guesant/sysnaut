@@ -1,0 +1,63 @@
+name: "Requirement"
+description: "Create a Requirement record using the SysNaut specification methodology."
+title: "Requirement: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Requirement"
+body:
+  - type: markdown
+    attributes:
+      value: "## Requirement statement"
+  - type: textarea
+    id: requirement-statement
+    attributes:
+      label: "Requirement statement"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe requirement statement."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Rationale"
+  - type: textarea
+    id: rationale
+    attributes:
+      label: "Rationale"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe rationale."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Applicability"
+  - type: textarea
+    id: applicability
+    attributes:
+      label: "Applicability"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe applicability."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Verification criteria"
+  - type: textarea
+    id: verification-criteria
+    attributes:
+      label: "Verification criteria"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe verification criteria."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Relationships"
+  - type: textarea
+    id: relationships
+    attributes:
+      label: "Relationships"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe relationships."
+    validations:
+      required: false

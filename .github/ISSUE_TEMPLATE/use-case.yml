@@ -1,0 +1,85 @@
+name: "Use Case"
+description: "Create a Use Case record using the SysNaut specification methodology."
+title: "Use Case: "
+labels:
+  - "category:specification"
+  - "needs-triage"
+type: "Use Case"
+body:
+  - type: markdown
+    attributes:
+      value: "## Objective"
+  - type: textarea
+    id: objective
+    attributes:
+      label: "Objective"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe objective."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Actors"
+  - type: textarea
+    id: actors
+    attributes:
+      label: "Actors"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe actors."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Preconditions and trigger"
+  - type: textarea
+    id: preconditions-and-trigger
+    attributes:
+      label: "Preconditions and trigger"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe preconditions and trigger."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Main success scenario"
+  - type: textarea
+    id: main-success-scenario
+    attributes:
+      label: "Main success scenario"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe main success scenario."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Alternative and exceptional scenarios"
+  - type: textarea
+    id: alternative-and-exceptional-scenarios
+    attributes:
+      label: "Alternative and exceptional scenarios"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe alternative and exceptional scenarios."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Postconditions and acceptance"
+  - type: textarea
+    id: postconditions-and-acceptance
+    attributes:
+      label: "Postconditions and acceptance"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe postconditions and acceptance."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Relationships"
+  - type: textarea
+    id: relationships
+    attributes:
+      label: "Relationships"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe relationships."
+    validations:
+      required: false

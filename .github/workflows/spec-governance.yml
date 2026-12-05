@@ -1,0 +1,55 @@
+name: Specification governance
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/scripts/**"
+      - ".github/workflows/**"
+      - ".github/zizmor.yml"
+  pull_request:
+    paths:
+      - ".github/ISSUE_TEMPLATE/**"
+      - ".github/scripts/**"
+      - ".github/workflows/**"
+      - ".github/zizmor.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  ACTIONLINT_VERSION: v1.7.12
+  ZIZMOR_VERSION: 1.33.1
+jobs:
+  issue-forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate issue type and category templates
+        run: python3 .github/scripts/validate_issue_forms.py
+      - name: Test issue invariant validator
+        run: python3 -m unittest discover -s .github/scripts -p 'test_*.py'
+  actionlint:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check GitHub Actions workflows
+        run: go run "github.com/rhysd/actionlint/cmd/actionlint@${ACTIONLINT_VERSION}" -color
+  zizmor:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          enable-cache: false
+      - name: Audit GitHub Actions workflows
+        run: uvx "zizmor@${ZIZMOR_VERSION}" --format=github .github/workflows/

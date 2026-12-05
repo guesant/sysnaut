@@ -1,0 +1,74 @@
+name: "Epic"
+description: "Create a Epic record using the SysNaut specification methodology."
+title: "Epic: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Epic"
+body:
+  - type: markdown
+    attributes:
+      value: "## Objective and expected outcome"
+  - type: textarea
+    id: objective-and-expected-outcome
+    attributes:
+      label: "Objective and expected outcome"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe objective and expected outcome."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Motivation"
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "Motivation"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe motivation."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Scope and non-goals"
+  - type: textarea
+    id: scope-and-non-goals
+    attributes:
+      label: "Scope and non-goals"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe scope and non-goals."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Acceptance criteria"
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe acceptance criteria."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Child work items"
+  - type: textarea
+    id: child-work-items
+    attributes:
+      label: "Child work items"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe child work items."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Risks and dependencies"
+  - type: textarea
+    id: risks-and-dependencies
+    attributes:
+      label: "Risks and dependencies"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe risks and dependencies."
+    validations:
+      required: false

@@ -1,0 +1,63 @@
+name: "Enhancement"
+description: "Create a Enhancement record using the SysNaut specification methodology."
+title: "Enhancement: "
+labels:
+  - "category:work"
+  - "needs-triage"
+type: "Enhancement"
+body:
+  - type: markdown
+    attributes:
+      value: "## Current behavior"
+  - type: textarea
+    id: current-behavior
+    attributes:
+      label: "Current behavior"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe current behavior."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Desired behavior and user value"
+  - type: textarea
+    id: desired-behavior-and-user-value
+    attributes:
+      label: "Desired behavior and user value"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe desired behavior and user value."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Acceptance criteria"
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: "Acceptance criteria"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe acceptance criteria."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Specification links"
+  - type: textarea
+    id: specification-links
+    attributes:
+      label: "Specification links"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe specification links."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Verification"
+  - type: textarea
+    id: verification
+    attributes:
+      label: "Verification"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe verification."
+    validations:
+      required: false

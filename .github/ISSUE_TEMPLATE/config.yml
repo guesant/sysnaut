@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: SysNaut methodology and issue taxonomy
+    url: https://github.com/guesant/sysnaut/issues/1
+    about: Read the permanent methodology before opening a knowledge, specification, or work item.

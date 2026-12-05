@@ -1,0 +1,63 @@
+name: "Reference"
+description: "Create a Reference record using the SysNaut specification methodology."
+title: "Reference: "
+labels:
+  - "category:knowledge"
+  - "needs-triage"
+type: "Reference"
+body:
+  - type: markdown
+    attributes:
+      value: "## Question or topic"
+  - type: textarea
+    id: question-or-topic
+    attributes:
+      label: "Question or topic"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe question or topic."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Evidence and sources"
+  - type: textarea
+    id: evidence-and-sources
+    attributes:
+      label: "Evidence and sources"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe evidence and sources."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Findings"
+  - type: textarea
+    id: findings
+    attributes:
+      label: "Findings"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe findings."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Limitations and freshness"
+  - type: textarea
+    id: limitations-and-freshness
+    attributes:
+      label: "Limitations and freshness"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe limitations and freshness."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Related issues"
+  - type: textarea
+    id: related-issues
+    attributes:
+      label: "Related issues"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe related issues."
+    validations:
+      required: false

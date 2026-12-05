@@ -1,0 +1,52 @@
+name: "Glossary"
+description: "Create a Glossary record using the SysNaut specification methodology."
+title: "Glossary: "
+labels:
+  - "category:knowledge"
+  - "needs-triage"
+type: "Glossary"
+body:
+  - type: markdown
+    attributes:
+      value: "## Term and definition"
+  - type: textarea
+    id: term-and-definition
+    attributes:
+      label: "Term and definition"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe term and definition."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Context and examples"
+  - type: textarea
+    id: context-and-examples
+    attributes:
+      label: "Context and examples"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe context and examples."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Related terms"
+  - type: textarea
+    id: related-terms
+    attributes:
+      label: "Related terms"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe related terms."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Source"
+  - type: textarea
+    id: source
+    attributes:
+      label: "Source"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe source."
+    validations:
+      required: false

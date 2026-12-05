@@ -1,0 +1,85 @@
+name: "Architecture"
+description: "Create a Architecture record using the SysNaut specification methodology."
+title: "Architecture: "
+labels:
+  - "category:knowledge"
+  - "needs-triage"
+type: "Architecture"
+body:
+  - type: markdown
+    attributes:
+      value: "## Context and scope"
+  - type: textarea
+    id: context-and-scope
+    attributes:
+      label: "Context and scope"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe context and scope."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Architecture boundaries"
+  - type: textarea
+    id: architecture-boundaries
+    attributes:
+      label: "Architecture boundaries"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe architecture boundaries."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Components and responsibilities"
+  - type: textarea
+    id: components-and-responsibilities
+    attributes:
+      label: "Components and responsibilities"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe components and responsibilities."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Contracts and relationships"
+  - type: textarea
+    id: contracts-and-relationships
+    attributes:
+      label: "Contracts and relationships"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe contracts and relationships."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Quality and security constraints"
+  - type: textarea
+    id: quality-and-security-constraints
+    attributes:
+      label: "Quality and security constraints"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe quality and security constraints."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Implementation coverage"
+  - type: textarea
+    id: implementation-coverage
+    attributes:
+      label: "Implementation coverage"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe implementation coverage."
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: "## Open questions"
+  - type: textarea
+    id: open-questions
+    attributes:
+      label: "Open questions"
+      description: "Add only information relevant to this record; link related issues by stable ID."
+      placeholder: "Describe open questions."
+    validations:
+      required: false

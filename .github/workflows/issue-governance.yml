@@ -1,0 +1,24 @@
+name: Issue governance
+on:
+  issues:
+    types: [opened, edited, labeled, unlabeled, reopened, typed, untyped]
+permissions:
+  contents: read
+  issues: read
+jobs:
+  issue-category:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Validate issue type and category label
+        env:
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_API_URL: ${{ github.api_url }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/validate_issue_event.py
